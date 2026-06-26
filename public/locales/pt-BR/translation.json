@@ -1,0 +1,11 @@
+{
+    "app": {
+      "title": "Internacionalização do TaskFlow",
+      "subtitle": "Aprendendo tradução em aplicações React",
+      "select_language": "Selecione um idioma",
+      "portuguese": "Português",
+      "english": "Inglês",
+      "date": "Data",
+      "number": "Número"
+    }
+  }

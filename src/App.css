@@ -1,0 +1,43 @@
+.app{
+
+  text-align:center;
+  
+  }
+  
+  
+  
+  .app-header{
+  
+  background:#282c34;
+  
+  padding:40px;
+  
+  color:white;
+  
+  }
+  
+  
+  
+  button{
+  
+  padding:8px;
+  
+  margin:8px;
+  
+  background:#282c34;
+  
+  color:white;
+  
+  border-radius:4px;
+  
+  cursor:pointer;
+  
+  }
+  
+  
+  
+  .select-language{
+  
+  margin-top:50px;
+  
+  }
